@@ -1,1 +1,30 @@
-}
+[
+  {
+    "id": 1,
+    "description": "train biceps",
+    "status": "done",
+    "createdAt": "2026-12-22T21:12:43.989Z",
+    "lastUpdate": "2026-12-22T21:39:42.387Z"
+  },
+  {
+    "id": 3,
+    "description": "train chest",
+    "status": "todo",
+    "createdAt": "2026-12-22T21:13:14.501Z",
+    "lastUpdate": 0
+  },
+  {
+    "id": 4,
+    "description": "Learn JavaScript",
+    "status": "todo",
+    "createdAt": "2026-12-22T21:39:41.235Z",
+    "lastUpdate": null
+  },
+  {
+    "id": 5,
+    "description": "Build a portfolio",
+    "status": "todo",
+    "createdAt": "2026-12-22T21:39:41.580Z",
+    "lastUpdate": null
+  }
+]
